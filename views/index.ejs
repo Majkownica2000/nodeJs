@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+  <meta charset="UTF-8">
+  <title>
+    <%= title %>
+  </title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom styl -->
+  <style>
+    body {
+      background: linear-gradient(120deg, #e0e7ff, #f8fafc);
+    }
+
+    .card {
+      border: none;
+      border-radius: 20px;
+    }
+
+    .form-label {
+      font-weight: 500;
+    }
+
+    .btn-primary {
+      background: linear-gradient(90deg, #4f46e5, #6366f1);
+      border: none;
+    }
+
+    .btn-primary:hover {
+      opacity: 0.9;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container py-5">
+
+    <!-- karta formuláře -->
+    <div class="card shadow-lg p-4 mx-auto" style="max-width: 600px;">
+
+      <!-- nadpis -->
+      <h2 class="text-center mb-4">
+        <%= title %>
+      </h2>
+
+      <!-- formulář -->
+      <form action="/submit" method="POST" class="mt-3">
+
+
+        <div class="mb-3">
+          <label class="form-label">Oblíbený předmět</label>
+
+          <select class="form-select" name="predmet" required>
+            <option value="">Vyber...</option>
+            <option value="Anglický jazyk">Anglický jazyk</option>
+            <option value="Dějiny a literatura">Dějiny a literatura</option>
+            <option value="Český jazyk">Český jazyk</option>
+            <option value="Matematika">Matematika</option>
+            <option value="Fyzika">Fyzika</option>
+            <option value="Elektrotechnika">Elektrotechnika</option>
+            <option value="Programové vybavení">Programové vybavení</option>
+            <option value="Počítačová grafika">Počítačová grafika</option>
+            <option value="Programování počítačů">Programování počítačů</option>
+            <option value="Počítačové sítě">Počítačové sítě</option>
+            <option value="Občanská nauka">Občanská nauka</option>
+            <option value="Ekonomika">Ekonomika</option>
+            <option value="Tělesná výchova">Tělesná výchova</option>
+            <option value="Hardware">Hardware</option>
+          </select>
+        </div>
+
+
+        <div class="mb-3">
+          <label class="form-label">Kolik hodin denně trávíš na PC?</label>
+
+          <select class="form-select" name="hodiny" required>
+            <option value="">Vyber...</option>
+            <option value="0-2">0–2 hodiny</option>
+            <option value="2-4">2–4 hodiny</option>
+            <option value="4-7">4-7 hodin</option>
+            <option value="7+">7+ hodin</option>
+          </select>
+        </div>
+
+
+        <div class="mb-3">
+          <label class="form-label">Kolik času se denně učíš mimo školu?</label>
+
+          <select class="form-select" name="uceni" required>
+            <option value="">Vyber...</option>
+            <option value="0-0.5">0–30 minut</option>
+            <option value="0.5-1">30–60 minut</option>
+            <option value="1-2">1–2 hodiny</option>
+            <option value="2+">2+ hodin</option>
+          </select>
+        </div>
+
+
+        <div class="mb-3">
+          <label class="form-label">Co by se mělo zlepšit?</label>
+
+          <textarea class="form-control" name="zlepseni" rows="3" required></textarea>
+        </div>
+
+        <!-- submit -->
+        <button class="btn btn-primary w-100">
+          Odeslat odpověď
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</body>
+
+</html>
